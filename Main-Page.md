@@ -1,1 +1,1 @@
-![Main Page](images/main-menu.png)
+![](images/main-menu.png)
