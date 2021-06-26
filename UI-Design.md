@@ -2,4 +2,4 @@
 
 [Main Page](UI-Design/Main-Page)
 
-![](images/uml.png)
+![UML](images/uml.png)
