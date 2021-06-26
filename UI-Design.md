@@ -1,5 +1,5 @@
 # UI Design
 
-[Main Page](UI-Design/Main-Page)
+![Main Page](images/,ain-menu.png)
 
 ![UML](images/uml.png)
