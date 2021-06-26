@@ -1,1 +1,1 @@
-[[/images/main-menu.png|ALT TEXT]]
+![Main Menu](images/main-menu.png)
